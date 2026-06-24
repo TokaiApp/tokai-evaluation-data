@@ -2,7 +2,7 @@
 
 Raw evaluation data supporting the paper:
 
-> **Tokai: Cognitive-State-Aware Agentic Productivity System for Neurodivergent Users**
+> **Tokai: Cognitive-State-Aware Agentic Productivity System for Neurodivergent Users** <br>
 > Seth Austin Harding, Hao-Yuan Chen, Shih-Wei Liao, Li-Wei Ko, Tony Siu, Ming-Fong Sie
 
 ---
